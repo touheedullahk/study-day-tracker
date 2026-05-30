@@ -1,1 +1,6 @@
-﻿Touheedullah | Database | 30 minutes | Okay | 30/05/2026
+StudyDay Tracker Report
+=======================
+
+Touheedullah | Programming | 30 minutes | Okay | 30/05/2026
+Touheedullah | Mathematics | 30 minutes | Tired | 30/05/2026
+Touheedullah | English | 30 minutes | Happy | 30/05/2026
